@@ -1,6 +1,4 @@
-# Master Tables
-
-generated in `results/`
+Master tables are generated in `results/`.
 
 ## Columns
 
