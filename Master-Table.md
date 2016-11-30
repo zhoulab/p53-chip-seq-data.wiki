@@ -2,35 +2,37 @@ Master tables are generated in `results/`.
 
 ## Columns
 
+Below, columns are grouped together by source. Columns names are in bold.
+
 ### Merging / samples
 
-* `chr`/`start`/`end` from merged regions (`MACSscore_summary_valid_merged.bed`)
-* `sample_count`
-* [Sample name 1]
+* **chr**/**start**/**end** from merged regions (`MACSscore_summary_valid_merged.bed`)
+* **sample_count**
+* **[Sample name 1]**
 * ...
-* [Sample name *n*]
+* **[Sample name *n*]**
 
 ### Annotation information
 
 source: `[sample name].anno`
 
-* `detailed_annotation`
-* `annotation`
-* TODO: `annotation_type`
-* `gene`
+* **detailed_annotation**
+* **annotation**
+* TODO: **annotation_type**
+* **gene**
 
 ### Matrix information
 
 source: `mast_out.bed`
 
-* `P53match_score_max`
+* **P53match\_score\_max**
     * comma-delimited list of P53 match scores
-* `P53match_score_all`
-    * maximum value P53 match score from `P53match_score_max`
-* TODO: `matrix_ID_max`
-   * row index from `mast_out.bed` corresponding to `P53match_score_max`
-* TODO: `matrix_ID_all`
-   * comma-delimited list of row indices from `mast_out.bed` corresponding to values in `P53match_score_all`
+* **P53match\_score\_all**
+    * maximum value P53 match score from **P53match\_score\_max**
+* TODO: **matrix\_ID\_max**
+   * row index from `mast_out.bed` corresponding to **P53match\_score\_max**
+* TODO: **matrix\_ID\_all**
+   * comma-delimited list of row indices from `mast_out.bed` corresponding to values in **P53match\_score\_all**
 
 ### BED information
 
@@ -38,14 +40,14 @@ intersect with merged peaks and aggregate scores.
 
 source: `MACSscore_summary_valid_merged.anno`
 
-* `MACS_all`
+* **MACS_all**
     * comma-delimited list of MACS scores
-* `MACS_max`
+* **MACS_max**
     * maximum value MACS score from `MACS_all`
-* `FE_all`
+* **FE_all**
     * comma-delimited list of Fold Enrichment scores
-* `FE_max`
-    * maximum value Fold Enrichment score from `FE_all`
+* **FE_max**
+    * maximum value Fold Enrichment score from **FE_all**
 
 ### Repeat information
 
