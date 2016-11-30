@@ -24,16 +24,28 @@ source: `[sample name].anno`
 source: `mast_out.bed`
 
 * `P53match_score_max`
-* TODO: `matrix_ID`
-* TODO: `P53match_scores`
-* TODO: `matrix_IDs`
+    * comma-delimited list of P53 match scores
+* `P53match_score_all`
+    * maximum value P53 match score from `P53match_score_max`
+* TODO: `matrix_ID_max`
+   * row index from `mast_out.bed` corresponding to `P53match_score_max`
+* TODO: `matrix_ID_all`
+   * comma-delimited list of row indices from `mast_out.bed` corresponding to values in `P53match_score_all`
 
 ### BED information
 
+intersect with merged peaks and aggregate scores.
+
 source: `MACSscore_summary_valid_merged.anno`
 
-* `MACS_max` from intersections with samples
-* `FE_max` from intersections with samples
+* `MACS_all`
+    * comma-delimited list of MACS scores
+* `MACS_max`
+    * maximum value MACS score from `MACS_all`
+* `FE_all`
+    * comma-delimited list of Fold Enrichment scores
+* `FE_max`
+    * maximum value Fold Enrichment score from `FE_all`
 
 ### Repeat information
 
@@ -43,25 +55,23 @@ source: `target.fa`
 * `peak_length`
 * `repeat_proportion`
 
-
 ## File specifics
 
 Filename pattern is `ChIP_master_table_[VALUE TYPE]_[FILTER].txt`
 
+* `VALUE_TYPE` denotes what value is used under the sample name columns.
+* `FILTER` denotes the filter option (if any) applied to the data.
+
 ### Value types
 
-`VALUE_TYPE` denotes what value is used under the sample name columns.
-
-* MACS
-* FE
+* `MACS`
+* `FE`
 
 ### Filters
 
-`FILTER` denotes the filter (if any) applied to the data.
-
-* maxmat
-    * all rows
-* intersect
+* `maxmat`
+    * exclude the comma-delimited aggregation columns
+* `intersect`
     * only contains rows with `sample_count` > 1
-* 6mat
+* `6mat`
     * only contains rows with `MACS_max` > 6
