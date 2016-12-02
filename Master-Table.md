@@ -14,7 +14,7 @@ Below, columns are grouped together by source. Columns names are in bold.
 
 ### Annotation information
 
-source: `[sample name].anno`
+source: `etc/MACSscore_summary_valid_merged.anno`
 
 * **detailed_annotation**
 * **annotation**
@@ -23,12 +23,12 @@ source: `[sample name].anno`
 
 ### Matrix information
 
-source: `mast_out.bed`
+source: `data/mast_out.bed`
 
-* **P53match\_score\_max**
-    * comma-delimited list of P53 match scores
 * **P53match\_score\_all**
-    * maximum value P53 match score from **P53match\_score\_max**
+    * comma-delimited list of P53 match scores
+* **P53match\_score\_max**
+    * maximum value P53 match score from **P53match\_score\_all**
 * TODO: **matrix\_ID\_max**
    * row index from `mast_out.bed` corresponding to **P53match\_score\_max**
 * TODO: **matrix\_ID\_all**
@@ -38,7 +38,7 @@ source: `mast_out.bed`
 
 intersect with merged peaks and aggregate scores.
 
-source: `MACSscore_summary_valid_merged.anno`
+source: `etc/MACSscore_summary_valid_fe.bed`
 
 * **MACS_all**
     * comma-delimited list of MACS scores
@@ -51,7 +51,7 @@ source: `MACSscore_summary_valid_merged.anno`
 
 ### Repeat information
 
-source: `target.fa`
+source: `data/target.fa`
 
 * `repeat_count`
 * `peak_length`
