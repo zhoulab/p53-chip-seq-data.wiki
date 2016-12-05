@@ -71,7 +71,7 @@ Filename pattern is `ChIP_master_table_[VALUE TYPE]_[FILTER].txt`
 
 ### Filters
 
-* `maxmat`
+* `max`
     * exclude the comma-delimited aggregation columns
 * `intersect`
     * only contains rows with `sample_count` > 1
