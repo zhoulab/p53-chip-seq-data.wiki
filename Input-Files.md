@@ -22,8 +22,8 @@ Input files are stored in in `data/`.
 * column order:
     * `chr`
     * `start` (+1)
-    * `stop`
-    * `length` (`stop` - `start - 1`)
+    * `end`
+    * `length` (`end` - `start - 1`)
     * MACS score (col 7)
     * `fold_enrichment`
 
